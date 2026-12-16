@@ -140,6 +140,63 @@
       transform: rotate(180deg);
     }
   </style>
+<!-- Tema Hakim Digima: -->
+<script>
+  tailwind.config = { theme: { extend: { colors: { blue: {
+    50:'#F0F6FF', 100:'#DDEBFF', 200:'#BDD8FF', 700:'#0B63D6', 800:'#0A4FAB', 900:'#062452'
+  } } } } };
+</script>
+<style>
+  :root { --navy:#062452; --blue:#2589FF; }
+  section[id] { scroll-margin-top:4rem; }
+  h1, h2, h3 { text-wrap:balance; }
+  a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible { outline:3px solid var(--blue); outline-offset:3px; }
+
+  /* Navbar */
+  body header a.bg-sky-500 { background:var(--blue); color:var(--navy); }
+  body header a.bg-sky-500:hover { background:#fff; }
+
+  /* Hero navy */
+  body > section:first-of-type { background:radial-gradient(ellipse at 85% 0%, #0d448f 0%, var(--navy) 60%); }
+  body > section:first-of-type .lg\:col-span-7 :is(h1, h1 span, strong, .font-extrabold) { color:#fff; }
+  body > section:first-of-type .lg\:col-span-7 p { color:#cfe0ff; }
+  body > section:first-of-type .lg\:col-span-7 > .inline-flex { background:rgba(255,255,255,.1); border-color:rgba(255,255,255,.22); color:#fff; }
+  body > section:first-of-type .lg\:col-span-7 .grid { border-color:rgba(255,255,255,.18); }
+  body > section:first-of-type a[href="#paket"] { background:transparent; border-color:rgba(255,255,255,.35); color:#fff; }
+  body > section:first-of-type a[href="#paket"]:hover { background:rgba(255,255,255,.1); }
+  body > section:first-of-type .lg\:col-span-5 > div { border-top:4px solid var(--blue); box-shadow:0 24px 50px -20px rgba(0,0,0,.45); }
+  body .bg-amber-400 { background:var(--blue); color:var(--navy); }
+
+  /* Judul bagian */
+  body :is(#keunggulan, #paket, #alur-kerja, #faq) :is(h2, h3) { color:var(--navy); }
+  body :is(#keunggulan, #alur-kerja, #faq) .text-center > span.uppercase { display:none; }
+
+  /* Ikon dan nomor langkah seragam */
+  body #keunggulan .w-12 { background:#DDEBFF; color:#0B63D6; border-radius:.75rem; }
+  body #alur-kerja .w-10 { background:var(--navy); }
+
+  /* Paket harga */
+  body #paket li svg { color:#0B63D6; }
+  body #paket .bg-amber-100 { background:#F0F6FF; color:#0A4FAB; }
+  body #paket .border-2 { border-color:var(--blue); box-shadow:0 20px 40px -18px rgba(6,36,82,.35); }
+  @media (min-width:768px) { body #paket .border-2 { transform:translateY(-12px); } }
+
+  body #kalkulator .text-amber-300 { color:#7dd3fc; }
+
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } * { transition:none !important; animation:none !important; } }
+</style>
+<style>
+  /* Latar biru langit: ubah angka terakhir untuk mengatur kepekatan */
+  :root { --sky:96,180,255; }
+  body { background:#fff; }
+  body #keunggulan { background:linear-gradient(rgba(var(--sky),.07), rgba(var(--sky),.12)); }
+  body #paket { background:rgba(var(--sky),.22); }
+  body #kalkulator { background:rgba(var(--sky),.09); }
+  body #alur-kerja { background:rgba(var(--sky),.18); }
+  body #faq { background:linear-gradient(rgba(var(--sky),.07), rgba(var(--sky),.14)); }
+  body :is(#keunggulan, #paket, #kalkulator, #alur-kerja, #faq) { border-color:rgba(var(--sky),.25); }
+  body #keunggulan .p-6, body #faq .faq-item { background:#fff; border-color:rgba(var(--sky),.35); }
+</style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-700 selection:text-white">
 
